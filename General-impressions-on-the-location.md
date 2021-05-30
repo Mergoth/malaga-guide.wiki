@@ -1,5 +1,5 @@
-** Warning! Highly subjective material!
-All of the below is based highly on the personal experience of a Russian guy from Moscow, Russia. **
+**Warning! Highly subjective material!
+All of the below is based highly on the personal experience of a Russian guy from Moscow, Russia.**
 
 Like any place in this world, Malaga has its own strong and weak sides.
 And to be well prepared and make a well-informed decision about the relocation, you should consider them both closely.
@@ -13,7 +13,7 @@ And to be well prepared and make a well-informed decision about the relocation, 
 ## Pluses
 
  - Climate. First and foremost - apart from winters, which are still mostly very enjoyable outside the apartments, the climate is just great!
-You'll have sun most of the year, you'll have a very comfortable temperature even during the summer, with the temperature going too high (over +35 degrees) only during one week in the beginning of August. And the fresh breeze from the sea makes all the temperatures below +35 more than tolerable.
+You'll have sun most of the year, you'll have a very comfortable temperature even during the summer, with the temperature going too high (over +35 degrees) only during one week at the beginning of August. And the fresh breeze from the sea makes all the temperatures below +35 more than tolerable.
  - People. 
  - Cluture and places to visit.
  - Food.
