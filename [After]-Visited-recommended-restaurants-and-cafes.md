@@ -22,7 +22,7 @@ https://g.page/santacoffeecentro?share (perfect pancakes)
  
 ## Ice cream:
 https://goo.gl/maps/6f3z6jYimdauXnGK6 (Best Pistachio ice cream)
-https://goo.gl/maps/sGAbrv9TBkjyuqVK9 (Ice cream made on the show)
+https://goo.gl/maps/sGAbrv9TBkjyuqVK9 (Ice cream made on the display)
  
 ## Good food: 
 https://g.page/madeinterranearestaurante?share (блюд не много, но в целом очень вкусно, неплохой пульпо)
