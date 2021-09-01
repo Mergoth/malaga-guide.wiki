@@ -30,3 +30,23 @@ https://g.page/AsadorInakiMalaga?share (навернео один из лучш�
 https://g.page/angusmuelleuno?share (стейк тоже ничего, но по хуже, зато по доступнее цены)
 https://g.page/Byokostrachan?share (вкусная еда)
 https://g.page/los-marangos-restaurant-malaga?share (тоже неплохое место)
+
+# From Diego P.
+## Good restaurants around EPAM Office
+
+*C&C Litoral*
+Location: https://www.google.com/maps/place/C%26C+litoral/@36.6830492,-4.4554107,17z/data=!3m1!4b1!4m5!3m4!1s0xd72f916295c587d:0x25382c12e55efc0a!8m2!3d36.6830449!4d-4.453222
+Recommendations:
+ - Papas bravas
+ - Basically all the menu!
+
+*La Casita*
+Location:
+https://www.google.com/maps/place/La+casita33/@36.6830704,-4.4619768,15z/data=!3m1!5s0xd72f9c6a735fe27:0xa3273f9edb4863c7!4m9!1m2!2m1!1sLa+casita!3m5!1s0x0:0x3a69b608bbf42b4f!8m2!3d36.6825069!4d-4.4535085!15sCglMYSBjYXNpdGFaCyIJbGEgY2FzaXRhkgENYmFyX2FuZF9ncmlsbA
+Recommendations:
+- Ensalada de mango
+- Pata de pulpo
+- Secreto Iberico
+- Puntillitas de lomo
+- Revuelto con trufa y Foie
+- All the other stuff
